@@ -5,5 +5,12 @@
     "url": "https://hoverlens.app/",
     "icon": "/hoverlens/assets/app-icon.png",
     "label_html": "HoverLens - <strong>悬</strong>浮翻<strong>译</strong>"
+  },
+  {
+    "name": "PhotoSelection",
+    "label": "PhotoSelection - 摄影选片",
+    "url": "https://yifanlu0227.github.io/photo-selection/",
+    "icon": "/photo-selection/assets/app-icon.png",
+    "label_html": "PhotoSelection - <span lang=\"zh-Hans\" style=\"white-space:nowrap\">摄影选片</span>"
   }
 ]
